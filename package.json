@@ -1,0 +1,16 @@
+{
+  "name": "twitter",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npx @tailwindcss/cli -i ./css/input.css -o ./css/output.css",
+    "watch": "npx @tailwindcss/cli -i ./css/input.css -o ./css/output.css --watch",
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "tailwindcss": "^4.2.2"
+  },
+  "dependencies": {
+    "vite": "^8.0.1"
+  }
+}
